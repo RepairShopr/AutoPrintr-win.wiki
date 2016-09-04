@@ -1,5 +1,3 @@
-# Contributing
-
 Requests for new features and bugfixes are welcome from the community. Questions can be asked on the issues page. Before creating a new issue, please take a moment to search and make sure a similar issue does not already exist or already fixed.
 
 If you have changes you would like to contribute to the best practices guidelines, you can do that by forking the repository and creating a pull request back to this repository.
