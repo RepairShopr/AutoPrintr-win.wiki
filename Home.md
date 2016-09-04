@@ -12,3 +12,4 @@ Welcome to the AutoPrintr-win wiki!
 * [Installer](https://github.com/RepairShopr/AutoPrintr-win/wiki/Installer)
 * [Releasing new version](https://github.com/RepairShopr/AutoPrintr-win/wiki/Releasing-new-version)
 * [Update feature](https://github.com/RepairShopr/AutoPrintr-win/wiki/Update-feature)
+* [Code documentation](https://github.com/RepairShopr/AutoPrintr-win/blob/master/docs/Release.md)
