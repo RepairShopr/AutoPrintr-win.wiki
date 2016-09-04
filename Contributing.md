@@ -16,7 +16,7 @@ If you have changes you would like to contribute to the best practices guideline
 6. Add documentation
 7. Send pull request back
 
-## If feature is comlicated and include a lot of more small features or it requre few authors
+## If feature is complicated and include a lot of more small features or it requre few authors
 
 1. Fork this repository
 2. Create new branch with feature name
