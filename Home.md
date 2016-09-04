@@ -1,14 +1,14 @@
 Welcome to the AutoPrintr-win wiki!
 
-***
+___
 
-For Users
+# For Users
 
 * Features list
 
-***
+___
 
-For Developers
+# For Developers
 
 * App configuration
 * Building AutoPrintr
