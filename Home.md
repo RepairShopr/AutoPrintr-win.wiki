@@ -7,8 +7,8 @@ Welcome to the AutoPrintr-win wiki!
 # For Developers
 
 * App configuration
-* Building AutoPrintr
-* Contributing
-* Installer
-* Releasing new version
-* Update feature
+* [Building AutoPrintr](https://github.com/RepairShopr/AutoPrintr-win/wiki/Building-AutoPrintr)
+* [Contributing](https://github.com/RepairShopr/AutoPrintr-win/wiki/Contributing)
+* [Installer](https://github.com/RepairShopr/AutoPrintr-win/wiki/Installer)
+* [Releasing new version](https://github.com/RepairShopr/AutoPrintr-win/wiki/Releasing-new-version)
+* [Update feature](https://github.com/RepairShopr/AutoPrintr-win/wiki/Update-feature)
