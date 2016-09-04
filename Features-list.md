@@ -1,5 +1,3 @@
-# Features list
-
 * Login to repairshopr.com via API
 * List of installed printers and available document types
 * Global location configuration
