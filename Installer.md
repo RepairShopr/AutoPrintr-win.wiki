@@ -1,5 +1,3 @@
-# Installer
-
 ## Used tools:
 * [NSIS](http://nsis.sourceforge.net/Main_Page)
 
