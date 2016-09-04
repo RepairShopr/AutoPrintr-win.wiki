@@ -2,7 +2,7 @@ Welcome to the AutoPrintr-win wiki!
 
 # For Users
 
-* Features list
+* [Features list](https://github.com/RepairShopr/AutoPrintr-win/wiki/Features-list)
 
 # For Developers
 
