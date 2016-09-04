@@ -1,8 +1,8 @@
 ## Required tools:
 
-* VS 2013 (other version not tested yet)
-* NSIS 3.0
-* 7zip
+* [Visual Studio 2013](https://www.visualstudio.com/) (other version not tested yet)
+* [NSIS 3.0](http://nsis.sourceforge.net/Main_Page)
+* [7-Zip](http://www.7-zip.org/)
 
 ## Building process
 
