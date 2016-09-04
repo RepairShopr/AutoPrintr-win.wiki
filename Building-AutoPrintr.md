@@ -1,5 +1,3 @@
-# Building AutoPrintr
-
 ## Required tools:
 
 * VS 2013 (other version not tested yet)
