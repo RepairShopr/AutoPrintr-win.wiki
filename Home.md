@@ -1,12 +1,8 @@
 Welcome to the AutoPrintr-win wiki!
 
-___
-
 # For Users
 
 * Features list
-
-___
 
 # For Developers
 
