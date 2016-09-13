@@ -2,6 +2,7 @@
 
 * [Visual Studio 2013](https://www.visualstudio.com/) (other version not tested yet)
 * [NSIS 3.0](http://nsis.sourceforge.net/Main_Page)
+  * [SimpleSC](http://nsis.sourceforge.net/NSIS_Simple_Service_Plugin), [Download](http://nsis.sourceforge.net/mediawiki/images/c/c9/NSIS_Simple_Service_Plugin_1.30.zip) (unpack _SimpleSC.dll_ to _C:/Program Files (x86)/NSIS/Plugins/*_)
 * [7-Zip](http://www.7-zip.org/)
 
 ## Building process
