@@ -17,7 +17,7 @@ Key is stored inside file `AutoPrintr/Credentials.cs`:
 Then execute next command in gitshell:
 
 ```
-git update-index --assume-unchanged AutoPrintr\Credentials.cs
+git update-index --assume-unchanged AutoPrintr\modules\Credentials.cs
 ```
 
 This command will prevent commiting this filw to repo, if it will change.
