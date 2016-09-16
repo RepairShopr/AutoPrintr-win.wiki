@@ -8,4 +8,6 @@
   * Print method
   * Register
 * Real time list of print jobs with they state
+* Autoupdate
+* Autorun for user, all users or service
 * Log
