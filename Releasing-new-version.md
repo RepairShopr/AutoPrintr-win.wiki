@@ -2,7 +2,7 @@
 2. Build project
 3. Create new release in GitHub releases tab
 4. For versions before 1.0.1: Set release tag and release name same as programm version `X.X.X` (OR IT WILL CRASH, UNTIL v1.0.1+)
-5. 2. Set release tag same as programm version `X.X.X`, release name can be any
+5. Set release tag same as programm version `X.X.X`, release name can be any
 6. Add full description for release
 7. Attach files:
   * `AutoPrintr_install.exe`
